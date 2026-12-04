@@ -9,7 +9,7 @@
 - 🎓 Cursando **Bacharelado em Ciência da Computação** na Universidade Cruzeiro do Sul (previsão de conclusão: ago/2028).
 - 🎯 **Objetivo:** estágio em desenvolvimento backend com Java.
 - 💻 Foco em Java, Programação Orientada a Objetos, estruturas de dados e construção de aplicações com acesso a banco de dados.
-- 📚 **Estudando agora:** Spring Boot, APIs REST e testes com JUnit.
+- 📚 **Estudando agora:** Spring Boot, APIs REST.
 - 🌐 Base complementar em Python, HTML, CSS e JavaScript.
 
 ---
@@ -32,7 +32,7 @@
 Sistema para [cadastro de clientes, registro de vendas e cálculo de comissões]. Desenvolvido com **Java e MySQL**, aplicando POO e [arquitetura em camadas].
 
 **[Associação Raios de Luz](https://github.com/phabv/associacao_raios_de_luz)**
-[Descreva em uma linha o problema que resolve e para quem.] Desenvolvido com **[tecnologias]**.
+[Lagepage pra uma associação de caridade que tem como finalidade mostrar os serviços oferecidos por ela] Desenvolvido com **[tecnologias: HTML5, CSS3, JavaScript]**.
 
 ---
 
