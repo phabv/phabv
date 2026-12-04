@@ -5,8 +5,8 @@
 ---
 
 ###  Sobre mim
-- 🎓 Cursando ** Bacharelado em Ciência da Computação**.
--  **Objetivo profissional:** Atuar e me desenvolver como Estagiário em Java.
+- 🎓 Cursando Bacharelado em Ciência da Computação.
+-  Objetivo profissional: Atuar e me desenvolver como Estagiário em Java.
 - 🎯 Atualmente focado em dominar a linguagem **Java**, Programação Orientada a Objetos (POO), estruturas de dados e construção de APIs/sistemas robustos estudando também sobre o framework Spring-Boot.
 - 💡 Possuo base e contato prévio com **SQL**, **Python** e tecnologias Web (**HTML, CSS, JavaScript**), aplicando-as de forma complementar em meus estudos.
 
