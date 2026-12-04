@@ -1,45 +1,42 @@
-# Olá, eu sou o Phablo Misael Alves da Silva  👋
+# Olá, eu sou o Phablo Misael 👋
 
- Estudante de Ciência da Computação | Foco em Desenvolvimento Java Backend
-
----
-
-###  Sobre mim
-- 🎓 Cursando Bacharelado em Ciência da Computação.
--  Objetivo profissional: Atuar e me desenvolver como Estagiário em Java.
-- 🎯 Atualmente focado em dominar a linguagem **Java**, Programação Orientada a Objetos (POO), estruturas de dados e construção de APIs/sistemas robustos estudando também sobre o framework Spring-Boot.
-- 💡 Possuo base e contato prévio com **SQL**, **Python** e tecnologias Web (**HTML, CSS, JavaScript**), aplicando-as de forma complementar em meus estudos.
+**Estudante de Ciência da Computação | Java • Spring Boot • MySQL | Buscando estágio em Desenvolvimento Backend**
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
-- **Linguagem Principal:** Java ☕
-- **Banco de Dados:** SQL 
-- **Conhecimentos Secundários:** Python, HTML5, CSS3, JavaScript
-- **Controle de Versão:** Git & GitHub
+### Sobre mim
+
+- 🎓 Cursando **Bacharelado em Ciência da Computação** na Universidade Cruzeiro do Sul (previsão de conclusão: ago/2028).
+- 🎯 **Objetivo:** estágio em desenvolvimento backend com Java.
+- 💻 Foco em Java, Programação Orientada a Objetos, estruturas de dados e construção de aplicações com acesso a banco de dados.
+- 📚 **Estudando agora:** Spring Boot, APIs REST e testes com JUnit.
+- 🌐 Base complementar em Python, HTML, CSS e JavaScript.
 
 ---
 
-### 📂 Projetos em Destaque
-- Associação Raios de Luz - https://github.com/phabv/associacao_raios_de_luz
-- Crm-de-Vendas - https://github.com/phabv/CRM-de-Vendas/tree/main
+### 🛠️ Tecnologias
+
+| Área | Ferramentas |
+|---|---|
+| Linguagem principal | Java ☕ |
+| Banco de dados | MySQL, SQL |
+| Em estudo | Spring Boot, JUnit |
+| Complementares | Python, HTML5, CSS3, JavaScript |
+| Ferramentas | Git, GitHub, VS Code, Eclipse |
 
 ---
 
-### 📫 Onde me encontrar
+### 📂 Projetos em destaque
+
+**[CRM de Vendas e Comissões](https://github.com/phabv/CRM-de-Vendas)**
+Sistema para [cadastro de clientes, registro de vendas e cálculo de comissões]. Desenvolvido com **Java e MySQL**, aplicando POO e [arquitetura em camadas].
+
+**[Associação Raios de Luz](https://github.com/phabv/associacao_raios_de_luz)**
+[Descreva em uma linha o problema que resolve e para quem.] Desenvolvido com **[tecnologias]**.
+
+---
+
+### 📫 Contato
+
 - **LinkedIn:** [linkedin.com/in/phablomisael](https://www.linkedin.com/in/phablomisael/)
-- **E-mail:** [phablo.misael@gmail.com](mailto:phablo.misael@gmail.com)
-<!--
-**phabv/phabv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **E-mail:** phablo.misael@gmail.com
