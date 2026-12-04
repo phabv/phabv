@@ -20,7 +20,7 @@
 |---|---|
 | Linguagem principal | Java ☕ |
 | Banco de dados | MySQL, SQL |
-| Em estudo | Spring Boot, JUnit |
+| Em estudo | Spring Boot |
 | Complementares | Python, HTML5, CSS3, JavaScript |
 | Ferramentas | Git, GitHub, VS Code, Eclipse |
 
@@ -28,15 +28,15 @@
 
 ### 📂 Projetos em destaque
 
-**[CRM de Vendas e Comissões](https://github.com/phabv/CRM-de-Vendas)**
-Sistema para [cadastro de clientes, registro de vendas e cálculo de comissões]. Desenvolvido com **Java e MySQL**, aplicando POO e [arquitetura em camadas].
+**CRM de Vendas e Comissões(https://github.com/phabv/CRM-de-Vendas)**
+Sistema para cadastro de clientes, registro de vendas e cálculo de comissões. Desenvolvido com **Java e MySQL**, aplicando POO e arquitetura em camadas.
 
-**[Associação Raios de Luz](https://github.com/phabv/associacao_raios_de_luz)**
-[Lagepage pra uma associação de caridade que tem como finalidade mostrar os serviços oferecidos por ela] Desenvolvido com **[tecnologias: HTML5, CSS3, JavaScript]**.
+**Associação Raios de Luz(https://github.com/phabv/associacao_raios_de_luz)**
+Landing page para uma associação de caridade que tem como finalidade mostrar os serviços oferecidos por ela Desenvolvido com **tecnologias: HTML5, CSS3, JavaScript**.
 
 ---
 
 ### 📫 Contato
 
-- **LinkedIn:** [linkedin.com/in/phablomisael](https://www.linkedin.com/in/phablomisael/)
+- **LinkedIn:** linkedin.com/in/phablomisael](https://www.linkedin.com/in/phablomisael/)
 - **E-mail:** phablo.misael@gmail.com
